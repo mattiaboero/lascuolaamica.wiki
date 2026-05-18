@@ -8,7 +8,7 @@
 
 ## Moduli chiave
 
-- `shared.js`: footer, modali, update log, wallet crediti, palette.
+- `shared.js`: footer, modali, update log, palette.
 - `subject-quiz-core.js`: logica quiz condivisa.
 - `questions-loader.js`: caricamento dataset JSON.
 - `sw.js`: cache PWA e funzionamento offline.
@@ -21,4 +21,4 @@
 
 ## Stato utente
 
-- Persistenza locale (`localStorage`): punteggi, preferenze, crediti.
+- Persistenza locale (`localStorage`): punteggi, preferenze.
