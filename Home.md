@@ -1,15 +1,41 @@
-# La Scuola Amica - Wiki
+# La Scuola Amica — Wiki tecnica
 
-Benvenuto nella wiki tecnica del progetto.
+Documentazione tecnica del progetto [lascuolaamica.it](https://lascuolaamica.it).
 
-## Pagine principali
+---
 
-- [Installazione e deploy](Installazione-e-Deploy)
-- [Architettura](Architettura)
-- [Contenuti e domande](Contenuti-e-Domande)
-- [Sicurezza, privacy e minori](Sicurezza-Privacy-e-Minori)
-- [Runbook release](Runbook-Release)
+## Pagine della wiki
 
-## Scopo del progetto
+| Pagina | Contenuto |
+|---|---|
+| [Architettura](Architettura) | Struttura frontend, quiz engine unificato, gestione dati |
+| [Installazione e deploy](Installazione-e-Deploy) | Avvio locale, build e pubblicazione |
+| [Contenuti e domande](Contenuti-e-Domande) | Pipeline editoriale, regole qualità, formato JSON |
+| [Sicurezza, privacy e minori](Sicurezza-Privacy-e-Minori) | Privacy-by-design, tutela minori e controlli di sicurezza |
+| [Runbook release](Runbook-Release) | Checklist pre-merge, deploy, rollback |
 
-La Scuola Amica è una piattaforma educativa gratuita per la scuola primaria, accessibile senza registrazione, con quiz a difficoltà progressiva e attenzione a inclusività, accessibilità e privacy.
+---
+
+## Il progetto in sintesi
+
+La Scuola Amica è una piattaforma educativa gratuita per la scuola primaria italiana. Quiz a risposta multipla su 8 materie (matematica, italiano, inglese, problemi, civica, geografia, storia, scienze), per le classi dalla 2ª alla 5ª.
+
+**7.375 domande** validate, coerenti con le Indicazioni Nazionali.
+
+Principi tecnici fondamentali:
+
+- **Statico** — nessun server applicativo, nessun database. Solo HTML, CSS, JavaScript e JSON.
+- **PWA offline-first** — funziona dopo il primo caricamento, su qualsiasi dispositivo.
+- **Privacy-by-design** — nessuna registrazione, nessun cookie di terze parti, dati di gioco salvati solo nella memoria locale del browser.
+- **Bacheca premi locale** — badge, coccarde, coppe e trofei sbloccati sul dispositivo, esportabili come immagine.
+- **WCAG 2.1 AA** — validata manualmente con tastiera, screen reader e riduzione movimento.
+- **Zero dipendenze runtime** — JavaScript vanilla, font self-hosted.
+
+---
+
+## Repository e pubblicazione
+
+- **Repo:** GitHub (branch `main`)
+- **Hosting:** piattaforma statica con pubblicazione automatica da `main`
+- **Build:** `bash scripts/export_for_cloudflare.sh` → directory `export/`
+- **Sicurezza:** gestita a livello infrastrutturale con regole e controlli dedicati
